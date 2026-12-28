@@ -27,7 +27,7 @@ const app = Vue.createApp({
             let searching = true;
             let randomNumber = 0;
             while(searching){
-                randomNumber = Math.round(Math.random() * (this.characters.length - 1));
+                randomNumber = Math.floor(Math.random() * this.characters.length);
                 if(this.includeLeaks == this.characters[randomNumber].leak || this.characters[randomNumber].leak == false) searching = false;
             }
             this.yourCharacter = this.characters[randomNumber];
